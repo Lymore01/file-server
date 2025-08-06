@@ -1,0 +1,19 @@
+@base_url=http://localhost:3000
+
+###
+GET {{base_url}}/health
+
+###
+GET {{base_url}}/files
+
+###
+GET {{base_url}}/cache-stats
+
+###
+GET {{base_url}}/files/example.txt
+
+###
+GET {{base_url}}/files/index.html
+
+###
+GET {{base_url}}/files/example.json
